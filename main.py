@@ -5,10 +5,15 @@ takes the longer route on purpose so the chapter can be finished.
 The heater hums, the radio goes down, and at the lights the driver
 says the thing out loud: nobody ever reads to him. The detour is
 not a delay at all -- it is exactly long enough, and the gratitude
-runs both ways between the reader and the man at the wheel.
+runs both ways between the reader and the man at the wheel. He
+chooses the long way round because the story matters more than the
+fare, and the thank-you spoken aloud at the second set of lights
+is the whole point of the ride.
 """
 
 import os
+
+OUTPUT_PATH = "/output/entry.txt"
 
 TEXT = (
     "Your taxi driver takes the long way home so you can finish the chapter. "
@@ -21,8 +26,8 @@ TEXT = (
 
 
 def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         f.write(TEXT)
 
 
